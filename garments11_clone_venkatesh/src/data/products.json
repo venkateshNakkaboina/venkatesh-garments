@@ -1,0 +1,4 @@
+[
+  {"id":1,"name":"Blue T-Shirt","price":299,"img":"/src/assets/img/sample1.jpg"},
+  {"id":2,"name":"Denim Jacket","price":1299,"img":"/src/assets/img/sample2.jpg"}
+]
